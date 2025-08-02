@@ -14,7 +14,7 @@ You can get BetaMidrash on the [Play  Store](https://play.google.com/store/apps/
 4. Add the ADT to Eclipse
 5. Open google-play-services_lib in Eclipse
 6. Open BetaMidrash
-7. Right click BetaMidrash -> Proporties -> Android -> Add. Then select google-play-services_lib
+7. Right click BetaMidrash -> Properties -> Android -> Add. Then select google-play-services_lib
 8. Connect android phone to computer. If you never did it, you need to enable developer mode on your phone (Settings -> About phone -> click Build Number 5 times).
 9. Run Project. You might need to change your USB options on your phone (for different phones, different options work)
 
